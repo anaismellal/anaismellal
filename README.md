@@ -3,6 +3,20 @@
 # 🤖 ANAIS MELLAL
 ### `IGEE (ex-INELEC) • University of Boumerdes, Algeria 🇩🇿`
 
+```text
+   ╭───────╮     _   _        _  _         __        __            _      _  _ 
+   │ ◉   ◉ │    | | | |  ___ | || |  ___   \ \      / /___   _ __ | |  __| || |
+   │  ╰─╯  │    | |_| | / _ \| || | / _ \   \ \ /\ / // _ \ | '__|| | / _` || |
+   ╰──┬─┬──╯    |  _  ||  __/| || || (_) |   \ V  V /| (_) || |   | || (_| ||_|
+    ╭─┴─┴─╮     |_| |_| \___||_||_| \___/     \_/\_/  \___/ |_|   |_| \__,_|(_)
+    │ ⚡  │
+    ╰─────╯
+```
+
+`• system online — welcome •`
+
+<br/>
+
 `🤖 Robotics & Hardware` • `🐍 Python` • `🛰️ Cisco Packet Tracer` • `🏅 CCNA 1` • `📡 anaismellal@gmail.com`
 
 </div>
@@ -68,3 +82,12 @@ if __name__ == "__main__":
     bot = AutonomousEngineer()
     bot.run_protocols()
 ```
+
+---
+
+<div align="center">
+
+`🤖 Robotics` • `🛰️ Cisco Packet Tracer` • `🐍 Python` • `⚡ Electronics` • `🏅 CCNA 1`
+
+</div>
+
