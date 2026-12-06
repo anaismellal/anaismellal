@@ -1,59 +1,83 @@
-### 🤖💜 `anais_unit_01` 💙⚡
+<div align="center">
 
-```yaml
-# ╔════════════════════════════════════════════════════════════════════╗
-# ║   [ SYSTEM ONLINE ]  ::  ANAIS MELLAL  ::  IGEE (ex-INELEC) NODE   ║
-# ╚════════════════════════════════════════════════════════════════════╝
-#
-#        [o_o]   < BEEP BOOP! Initializing robotics & network labs... >
-#        /|___|\
-#         /   \    🩷 💜 💙  STATUS: BUILDING & LEARNING  💙 💜 🩷
+![Header](https://shields.io🤖_ANAIS_MELLAL-IGEE_(ex--INELEC)_BOUMERDES-4F46E5?style=for-the-badge&labelColor=0F172A)
 
-unit_specs:
-  designation: "Anais Mellal 🤖"
-  base_station: "IGEE (ex-INELEC), Boumerdes, Algeria 🇩🇿"
-  primary_directive: "Electrical & Electronic Engineering ⚡"
-  comms_frequency: "anaismellal@gmail.com 📡"
-  curiosity_level: 100
+<br/>
 
-core_modules:
-  🦾 robotics_and_hardware:
-    status: "ACTIVE"
-    focus: "Sensors, actuators, microcontrollers & autonomous systems"
-  🛰️ packet_tracer_lab:
-    status: "READY"
-    focus: "Designing multi-router & switch topologies, VLANs & subnetting"
-  🐍 python_engine:
-    status: "LEARNING"
-    focus: "Writing scripts, automating tasks & logic control"
-  🔧 maker_lab:
-    status: "ACTIVE"
-    focus: "Circuit tinkering, debugging & building prototypes from scratch"
+![Robotics](https://shields.io🤖_Robotics_%26_Hardware-7C3AED?style=flat-square&logo=ros&logoColor=white)
+![Python](https://shields.io🐍_Python-2563EB?style=flat-square&logo=python&logoColor=white)
+![Packet Tracer](https://shields.io🛰️_Packet_Tracer-0284C7?style=flat-square&logo=cisco&logoColor=white)
+![CCNA 1](https://shields.io🏅_CCNA_1_Certified-6D28D9?style=flat-square&logo=cisco&logoColor=white)
+[![Email](https://shields.io📡_anaismellal%40gmail.com-DB2777?style=flat-square&logo=gmail&logoColor=white)](mailto:anaismellal@gmail.com)
 
-firmware_certifications:
-  - badge: "🏅 Cisco CCNA 1 (Introduction to Networks)"
-    authority: "Cisco Networking Academy"
-    checksum_verified: true
+</div>
 
-loaded_inventory:
-  simulators: ["Cisco Packet Tracer 🛰️"]
-  languages: ["Python 🐍"]
-  networking_skills: ["Routers & Switches", , "IPv4/IPv6 Subnetting", "Cisco IOS CLI"]
-  hardware_and_os: ["Electronics & Circuits 🔌", "Linux Terminal 🐧", "Git 🐙"]
+---
 
-active_processes:
-  - "🛰️ Building & troubleshooting virtual networks in Cisco Packet Tracer"
-  - "📚 Upgrading engineering skills @ IGEE (INELEC)"
-  - "⚙️ Bridging Python code + physical robotics + networks"
-  - "🤝 Open to: Robotics teams, network labs & geeky collabs 💡"
+### `// 01. SYSTEM MANIFEST` — `anais_unit.toml` 🤖
+
+```toml
+# ┌─────────────────────────────────────────────────────────────────────────┐
+# │   [o_o]  AUTONOMOUS ENGINEER UNIT  //  ELECTRICAL & ELECTRONIC ENG.     │
+# │  /|___|\  "Bridging circuits, networks & intelligent code"              │
+# │   /   \                                                                 │
+# └─────────────────────────────────────────────────────────────────────────┘
+
+[identity]
+designation = "Anais Mellal 🤖"
+institution = "🎓 IGEE (ex-INELEC), University of Boumerdes, Algeria 🇩🇿"
+discipline  = "⚡ Electrical & Electronic Engineering"
+comms       = "📡 anaismellal@gmail.com"
+
+[modules.robotics_and_hardware]
+focus       = "🦾 Microcontrollers, sensors, actuators & autonomous control"
+philosophy  = "🔧 Turning circuit diagrams & code into physical machines"
+
+[modules.network_engineering]
+credential  = "🏅 Cisco CCNA 1 — Introduction to Networks"
+environment = "🛰️ Cisco Packet Tracer"
+protocols   = ["🌐 TCP/IP", "📊 OSI Model", "🔀 VLANs & Switches", "🔢 IPv4/IPv6 Subnetting", "💻 Cisco IOS CLI"]
+
+[modules.software]
+language    = "🐍 Python"
+focus       = "⚙️ Automation scripts, hardware interfacing & algorithmic logic"
+```
+
+---
+
+### `// 02. CORE RUNTIME` — `robotics_node.py` ⚡
+
+```python
+from dataclasses import dataclass, field
+
+@dataclass
+class AutonomousEngineer:
+    unit: str = "Anais Mellal 🤖"
+    lab: str = "IGEE (ex-INELEC) — Boumerdes 🎓"
+    arsenal: list[str] = field(default_factory=lambda: [
+        "🐍 Python",
+        "🛰️ Cisco Packet Tracer",
+        "⚡ Embedded Electronics & Sensors",
+        "🐧 Linux & Git",
+    ])
+
+    def run_protocols(self) -> list[str]:
+        return [
+            "🛰️ Design & troubleshoot multi-router/switch topologies in Packet Tracer",
+            "🤖 Build autonomous robotics prototypes & microcontroller interfaces",
+            "🐍 Write clean Python scripts to automate engineering workflows",
+            "🚀 Collaborate on robotics teams, network labs & technical projects",
+        ]
+
+if __name__ == "__main__":
+    bot = AutonomousEngineer()
+    bot.run_protocols()
 ```
 
 ---
 
 <div align="center">
 
-`[ 🤖 ROBOTICS ]` • `[ 🛰️ CISCO PACKET TRACER ]` • `[ 🐍 PYTHON ]` • `[ ⚡ ELECTRONICS ]`
-
-📡 **Transmit signal:** `anaismellal@gmail.com`
+`🤖 Robotics` • `🛰️ Cisco Packet Tracer` • `🐍 Python` • `⚡ Electronics` • `🏅 CCNA 1`
 
 </div>
