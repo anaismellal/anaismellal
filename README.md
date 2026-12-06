@@ -1,14 +1,9 @@
 <div align="center">
 
-![Header](https://shields.io🤖_ANAIS_MELLAL-IGEE_(ex--INELEC)_BOUMERDES-4F46E5?style=for-the-badge&labelColor=0F172A)
+# 🤖 ANAIS MELLAL
+### `IGEE (ex-INELEC) • University of Boumerdes, Algeria 🇩🇿`
 
-<br/>
-
-![Robotics](https://shields.io🤖_Robotics_%26_Hardware-7C3AED?style=flat-square&logo=ros&logoColor=white)
-![Python](https://shields.io🐍_Python-2563EB?style=flat-square&logo=python&logoColor=white)
-![Packet Tracer](https://shields.io🛰️_Packet_Tracer-0284C7?style=flat-square&logo=cisco&logoColor=white)
-![CCNA 1](https://shields.io🏅_CCNA_1_Certified-6D28D9?style=flat-square&logo=cisco&logoColor=white)
-[![Email](https://shields.io📡_anaismellal%40gmail.com-DB2777?style=flat-square&logo=gmail&logoColor=white)](mailto:anaismellal@gmail.com)
+`🤖 Robotics & Hardware` • `🐍 Python` • `🛰️ Cisco Packet Tracer` • `🏅 CCNA 1` • `📡 anaismellal@gmail.com`
 
 </div>
 
@@ -73,11 +68,3 @@ if __name__ == "__main__":
     bot = AutonomousEngineer()
     bot.run_protocols()
 ```
-
----
-
-<div align="center">
-
-`🤖 Robotics` • `🛰️ Cisco Packet Tracer` • `🐍 Python` • `⚡ Electronics` • `🏅 CCNA 1`
-
-</div>
