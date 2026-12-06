@@ -57,30 +57,24 @@ focus       = "⚙️ Automation scripts, hardware interfacing & algorithmic log
 ### `// 02. CORE RUNTIME` — `robotics_node.py` ⚡
 
 ```python
-from dataclasses import dataclass, field
+engineer = "Anais Mellal 🤖"
+lab = "IGEE (ex-INELEC) — Boumerdes 🎓"
 
-@dataclass
-class AutonomousEngineer:
-    unit: str = "Anais Mellal 🤖"
-    lab: str = "IGEE (ex-INELEC) — Boumerdes 🎓"
-    arsenal: list[str] = field(default_factory=lambda: [
-        "🐍 Python",
-        "🛰️ Cisco Packet Tracer",
-        "⚡ Embedded Electronics & Sensors",
-        "🐧 Linux & Git",
-    ])
+skills = [
+    "🐍 Python",
+    "🛰️ Cisco Packet Tracer",
+    "⚡ Embedded Electronics & Sensors",
+    "🐧 Linux & Git",
+]
 
-    def run_protocols(self) -> list[str]:
-        return [
-            "🛰️ Design & troubleshoot multi-router/switch topologies in Packet Tracer",
-            "🤖 Build autonomous robotics prototypes & microcontroller interfaces",
-            "🐍 Write clean Python scripts to automate engineering workflows",
-            "🚀 Collaborate on robotics teams, network labs & technical projects",
-        ]
+goals = [
+    "🛰️ Build & troubleshoot router/switch topologies in Packet Tracer",
+    "🤖 Create robotics prototypes & microcontroller circuits",
+    "🐍 Write clean Python scripts to automate tasks",
+    "🚀 Collaborate on robotics teams & engineering labs",
+]
 
-if __name__ == "__main__":
-    bot = AutonomousEngineer()
-    bot.run_protocols()
+print(f"Booting {engineer} @ {lab}...")
 ```
 
 ---
@@ -90,4 +84,3 @@ if __name__ == "__main__":
 `🤖 Robotics` • `🛰️ Cisco Packet Tracer` • `🐍 Python` • `⚡ Electronics` • `🏅 CCNA 1`
 
 </div>
-
