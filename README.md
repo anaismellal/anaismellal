@@ -1,8 +1,8 @@
-### 🤖💜 `anais_unit_01.yml` 💙⚡
+### 🤖💜 `anais` 💙⚡
 
 ```yaml
 # ╔════════════════════════════════════════════════════════════════════╗
-# ║   [ SYSTEM ONLINE ]  ::  ANAIS MELLAL  ::  IGEE (ex-INELEC) NODE   ║
+# ║        ::  ANAIS MELLAL  ::  IGEE (ex-INELEC)  
 # ╚════════════════════════════════════════════════════════════════════╝
 #
 #        [o_o]   < BEEP BOOP! Initializing robotics & code protocols... >
@@ -14,16 +14,12 @@ unit_specs:
   base_station: "IGEE (ex-INELEC), Boumerdes, Algeria 🇩🇿"
   primary_directive: "Electrical & Electronic Engineering ⚡"
   comms_frequency: "anaismellal@gmail.com 📡"
-  theme_palette: ["🟣 Neon Purple", "🔵 Cyber Blue", "🩷 Electric Pink"]
-  caffeine_and_curiosity_level: 100
 
 core_modules:
   🦾 robotics_and_hardware:
     status: "ACTIVE"
-    focus: "Sensors, actuators, microcontrollers & autonomous systems"
   🐍 python_engine:
     status: "COMPILING..."
-    focus: "Writing scripts, automating workflows & logic control"
   🌐 network_matrix:
     status: "CONNECTED"
     focus: "Packet routing, switching, subnetting & protocol analysis"
