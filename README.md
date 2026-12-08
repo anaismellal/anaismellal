@@ -63,7 +63,6 @@ lab = "IGEE (ex-INELEC) — Boumerdes 🎓"
 skills = [
     "🐍 Python",
     "🛰️ Cisco Packet Tracer",
-    "⚡ Embedded Electronics & Sensors",
     "🐧 Linux & Git",
 ]
 
